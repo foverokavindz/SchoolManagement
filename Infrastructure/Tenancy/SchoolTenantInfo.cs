@@ -2,7 +2,7 @@
 
 namespace Infrastructure.Tenancy
 {
-    public class TenantInfo : ITenantInfo
+    public class SchoolTenantInfo : ITenantInfo
     {
         public string Id { get ; set ; }
         public string Identifier { get ; set ; }

@@ -3,7 +3,7 @@ using Microsoft.EntityFrameworkCore;
 
 namespace Infrastructure.Tenancy
 {
-    public class TenantDbContext : EFCoreStoreDbContext<TenantInfo>
+    public class TenantDbContext : EFCoreStoreDbContext<SchoolTenantInfo>
     {
         public TenantDbContext(DbContextOptions<TenantDbContext> options)
             : base(options)
@@ -14,7 +14,7 @@ namespace Infrastructure.Tenancy
         {
             base.OnModelCreating(modelBuilder);
 
-            modelBuilder.Entity<TenantInfo>().ToTable("Tenants", "Multitenancy");
+            modelBuilder.Entity<SchoolTenantInfo>().ToTable("Tenants", "Multitenancy");
         }
     }
 }
